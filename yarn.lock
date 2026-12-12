@@ -67,12 +67,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@snyk/protect@npm:1.1309.0":
-  version: 1.1309.0
-  resolution: "@snyk/protect@npm:1.1309.0"
+"@snyk/protect@npm:1.1309.1":
+  version: 1.1309.1
+  resolution: "@snyk/protect@npm:1.1309.1"
   bin:
     snyk-protect: bin/snyk-protect
-  checksum: 10c0/7bdcb6ddf2bff7fab4b554d631945e13edb9b404862677df430c49975a9eed3d3a43e048ce5a187696bf21ba8bcaeda00b1d20e1a856a7c9757386ba427a41e4
+  checksum: 10c0/02b81ddaff45f8004c3427140ed9387fbf10e663b09c690f76c32af4eccbe6d816351e60a7eaecb53c9747b0ba6a86cc234e726146123d1956484dc40af1b7bb
   languageName: node
   linkType: hard
 
@@ -915,7 +915,7 @@ __metadata:
   resolution: "spot-graphql-server@workspace:."
   dependencies:
     "@graphql-tools/mock": "npm:10.1.5"
-    "@snyk/protect": "npm:1.1309.0"
+    "@snyk/protect": "npm:1.1309.1"
     body-parser: "npm:2.4.0"
     cookie-parser: "npm:1.4.7"
     cors: "npm:2.8.6"
