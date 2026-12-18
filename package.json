@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@graphql-tools/mock": "10.1.5",
-    "@snyk/protect": "1.1309.1",
+    "@snyk/protect": "1.1310.0",
     "body-parser": "2.4.0",
     "cookie-parser": "1.4.7",
     "cors": "2.8.6",
