@@ -17,7 +17,7 @@
     "snyk-protect": "snyk-protect"
   },
   "dependencies": {
-    "@graphql-tools/mock": "10.1.5",
+    "@graphql-tools/mock": "10.1.6",
     "@snyk/protect": "1.1309.1",
     "body-parser": "2.4.0",
     "cookie-parser": "1.4.7",
